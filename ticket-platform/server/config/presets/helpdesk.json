@@ -1,0 +1,78 @@
+{
+    "labels": {
+        "ticket": "Ticket",
+        "tickets": "Tickets",
+        "answer": "Answer",
+        "answers": "Answers",
+        "asker": "Employee",
+        "solver": "IT Agent",
+        "knowledgeBase": "FAQ",
+        "tag": "Tag",
+        "entry": "Entry",
+        "entries": "Entries"
+    },
+    "categories": ["IT", "Billing", "HR", "General"],
+    "priorities": ["Low", "Medium", "High", "Critical"],
+    "statuses": ["open", "in-progress", "resolved", "closed"],
+    "statusLabels": {
+        "open": "Open",
+        "in-progress": "In Progress",
+        "resolved": "Resolved",
+        "closed": "Closed"
+    },
+    "statusTransitions": {
+        "open": ["in-progress"],
+        "in-progress": ["resolved", "open"],
+        "resolved": ["closed", "open"],
+        "closed": ["open"]
+    },
+    "statusActionLabels": {
+        "open": "↺ Reopen",
+        "in-progress": "▶ Start Working",
+        "resolved": "✓ Mark Resolved",
+        "closed": "🔒 Close"
+    },
+    "roles": {
+        "admin": { "label": "Admin", "canAnswer": true, "canAssign": true },
+        "agent": { "label": "IT Agent", "canAnswer": true, "canAssign": false },
+        "viewer": { "label": "Employee", "canAnswer": false, "canAssign": false }
+    },
+    "brand": {
+        "name": "IT Helpdesk",
+        "tagline": "Your issues, resolved fast",
+        "primaryColor": "#2185d0",
+        "icon": "📚"
+    },
+    "features": {
+        "voting": true,
+        "duplicateDetection": true,
+        "imageUploads": true,
+        "autoAssignment": true,
+        "chat": true,
+        "knowledgeBase": true
+    },
+    "categoryIcons": {
+        "IT": "💻",
+        "Billing": "💰",
+        "HR": "👥",
+        "General": "📋"
+    },
+    "categoryColors": {
+        "IT": "#60a5fa",
+        "Billing": "#4ade80",
+        "HR": "#c084fc",
+        "General": "#9ca3af"
+    },
+    "priorityColors": {
+        "Low": "#4ade80",
+        "Medium": "#fbbf24",
+        "High": "#f97316",
+        "Critical": "#ef4444"
+    },
+    "statusColors": {
+        "open": "#60a5fa",
+        "in-progress": "#fbbf24",
+        "resolved": "#4ade80",
+        "closed": "#9ca3af"
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "labels": {
+        "ticket": "Order",
+        "tickets": "Orders",
+        "answer": "Update",
+        "answers": "Updates",
+        "asker": "Customer",
+        "solver": "Staff",
+        "knowledgeBase": "Catalog",
+        "tag": "Label",
+        "entry": "Product",
+        "entries": "Products"
+    },
+    "categories": ["Electronics", "Food", "Clothing", "Returns", "Delivery", "General"],
+    "priorities": ["Standard", "Express", "Same-Day", "Urgent"],
+    "statuses": ["pending", "processing", "shipped", "delivered", "returned"],
+    "statusLabels": {
+        "pending": "Pending",
+        "processing": "Processing",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "returned": "Returned"
+    },
+    "statusTransitions": {
+        "pending": ["processing"],
+        "processing": ["shipped", "pending"],
+        "shipped": ["delivered", "returned"],
+        "delivered": ["returned"],
+        "returned": []
+    },
+    "statusActionLabels": {
+        "pending": "↺ Reset to Pending",
+        "processing": "▶ Start Processing",
+        "shipped": "📦 Mark Shipped",
+        "delivered": "✓ Mark Delivered",
+        "returned": "↩ Mark Returned"
+    },
+    "roles": {
+        "admin": { "label": "Manager", "canAnswer": true, "canAssign": true },
+        "agent": { "label": "Staff", "canAnswer": true, "canAssign": false },
+        "viewer": { "label": "Customer", "canAnswer": false, "canAssign": false }
+    },
+    "brand": {
+        "name": "RetailCare",
+        "tagline": "Orders tracked, customers happy",
+        "primaryColor": "#10b981",
+        "icon": "🛒"
+    },
+    "features": {
+        "voting": false,
+        "duplicateDetection": false,
+        "imageUploads": true,
+        "autoAssignment": true,
+        "chat": true,
+        "knowledgeBase": false
+    },
+    "categoryIcons": {
+        "Electronics": "📱",
+        "Food": "🍔",
+        "Clothing": "👗",
+        "Returns": "↩️",
+        "Delivery": "🚚",
+        "General": "📋"
+    },
+    "categoryColors": {
+        "Electronics": "#60a5fa",
+        "Food": "#fb923c",
+        "Clothing": "#c084fc",
+        "Returns": "#f87171",
+        "Delivery": "#4ade80",
+        "General": "#9ca3af"
+    },
+    "priorityColors": {
+        "Standard": "#4ade80",
+        "Express": "#fbbf24",
+        "Same-Day": "#f97316",
+        "Urgent": "#ef4444"
+    },
+    "statusColors": {
+        "pending": "#fbbf24",
+        "processing": "#60a5fa",
+        "shipped": "#c084fc",
+        "delivered": "#4ade80",
+        "returned": "#f87171"
+    }
+}

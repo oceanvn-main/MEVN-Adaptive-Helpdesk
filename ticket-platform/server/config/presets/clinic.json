@@ -1,0 +1,86 @@
+{
+    "labels": {
+        "ticket": "Appointment",
+        "tickets": "Appointments",
+        "answer": "Diagnosis",
+        "answers": "Diagnoses",
+        "asker": "Patient",
+        "solver": "Doctor",
+        "knowledgeBase": "Treatment Guide",
+        "tag": "Symptom",
+        "entry": "Treatment",
+        "entries": "Treatments"
+    },
+    "categories": ["Dental", "Eye", "General", "Cardiology", "Pediatrics", "Emergency"],
+    "priorities": ["Routine", "Soon", "Urgent", "Emergency"],
+    "statuses": ["booked", "checked-in", "in-consultation", "completed", "cancelled"],
+    "statusLabels": {
+        "booked": "Booked",
+        "checked-in": "Checked In",
+        "in-consultation": "In Consultation",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+    },
+    "statusTransitions": {
+        "booked": ["checked-in", "cancelled"],
+        "checked-in": ["in-consultation", "cancelled"],
+        "in-consultation": ["completed"],
+        "completed": [],
+        "cancelled": ["booked"]
+    },
+    "statusActionLabels": {
+        "booked": "📅 Rebook",
+        "checked-in": "✓ Check In",
+        "in-consultation": "🩺 Start Consultation",
+        "completed": "✅ Mark Completed",
+        "cancelled": "✗ Cancel"
+    },
+    "roles": {
+        "admin": { "label": "Admin", "canAnswer": true, "canAssign": true },
+        "agent": { "label": "Doctor", "canAnswer": true, "canAssign": false },
+        "viewer": { "label": "Patient", "canAnswer": false, "canAssign": false }
+    },
+    "brand": {
+        "name": "MediClinic",
+        "tagline": "Your health, our priority",
+        "primaryColor": "#06b6d4",
+        "icon": "🏥"
+    },
+    "features": {
+        "voting": false,
+        "duplicateDetection": false,
+        "imageUploads": true,
+        "autoAssignment": true,
+        "chat": true,
+        "knowledgeBase": true
+    },
+    "categoryIcons": {
+        "Dental": "🦷",
+        "Eye": "👁",
+        "General": "🩺",
+        "Cardiology": "❤️",
+        "Pediatrics": "👶",
+        "Emergency": "🚑"
+    },
+    "categoryColors": {
+        "Dental": "#60a5fa",
+        "Eye": "#c084fc",
+        "General": "#4ade80",
+        "Cardiology": "#f87171",
+        "Pediatrics": "#fbbf24",
+        "Emergency": "#ef4444"
+    },
+    "priorityColors": {
+        "Routine": "#4ade80",
+        "Soon": "#fbbf24",
+        "Urgent": "#f97316",
+        "Emergency": "#ef4444"
+    },
+    "statusColors": {
+        "booked": "#60a5fa",
+        "checked-in": "#fbbf24",
+        "in-consultation": "#c084fc",
+        "completed": "#4ade80",
+        "cancelled": "#9ca3af"
+    }
+}

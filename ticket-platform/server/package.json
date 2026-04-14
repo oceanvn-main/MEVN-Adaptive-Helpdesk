@@ -1,0 +1,33 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start-server": "nodemon server.js",
+    "start-custom-router": "cross-env ROUTER_MODE=custom PARSER_MODE=node nodemon server.js",
+    "start-custom-parser": "cross-env ROUTER_MODE=express PARSER_MODE=custom nodemon server.js",
+    "start-full-custom": "cross-env ROUTER_MODE=custom PARSER_MODE=custom nodemon server.js",
+    "seed": "node seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "fuse.js": "^7.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.3.3",
+    "multer": "^2.1.1",
+    "nano": "^11.0.5",
+    "natural": "^8.1.1",
+    "socket.io": "^4.8.3"
+  }
+}
